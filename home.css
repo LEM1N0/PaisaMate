@@ -1,0 +1,13 @@
+/* home page  */
+.banner { display: block; width: auto; max-width: 100%; height: auto; max-height: 24vh; margin: 8px auto 0; }
+.home { max-width: 900px; margin: 0 auto; padding: 0 20px; text-align: center; }
+.home h2 { margin: 10px 0 8px; font-size: 18px; }
+.home h3 { margin: 6px 0 4px; font-size: 15px; }
+.home p { margin: 0; font-size: 13px; }
+.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.three > div { background: #fff; border-radius: 14px; padding: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.07); }
+.three svg { box-sizing: border-box; width: 40px; height: 40px; padding: 9px; border-radius: 50%; background: #dcfce7; color: #16a34a; }
+.num { display: inline-block; width: 32px; height: 32px; line-height: 32px; border-radius: 50%; background: #16a34a; color: #fff; font-weight: bold; }
+.home .cta { display: inline-block; width: auto; margin: 12px 0 0; padding: 11px 30px; text-decoration: none; }
+.footer { margin-top: 8px; padding: 8px; }
+@media (max-width: 700px) { .three { grid-template-columns: 1fr; } }
